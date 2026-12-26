@@ -1,0 +1,2 @@
+- Translation engine: bergamot-translator 0.4.9, https://github.com/browsermt/bergamot-translator (MPL 2.0), unchanged
+- Models: Mozilla Firefox Translations, base-memory en-es and es-en, https://github.com/mozilla/firefox-translations-models (MPL 2.0), renamed and otherwise unchanged
