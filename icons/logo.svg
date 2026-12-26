@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>ChatBridge</title>
+  <rect width="128" height="128" rx="28" fill="#123C3A"/>
+  <path fill="#FFF4DC" d="M30 22H66A16 16 0 0 1 82 38V58A16 16 0 0 1 66 74H34L14 92V38A16 16 0 0 1 30 22Z"/>
+  <path fill="#FFB52E" d="M62 42H98A16 16 0 0 1 114 58V112L94 94H62A16 16 0 0 1 46 78V58A16 16 0 0 1 62 42Z"/>
+  <path fill="#E4572E" d="M62 42H82V58A16 16 0 0 1 66 74H46V58A16 16 0 0 1 62 42Z"/>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "ChatBridge: DM translator for Instagram",
+  "version": "1.2.0",
+  "description": "Read Instagram DMs in your language and reply in theirs. English and Spanish work offline, 39 more use a free online translator.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "languages.js",
+        "slang.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "short_name": "ChatBridge",
+  "host_permissions": [
+    "https://api.mymemory.translated.net/*"
+  ]
+}
